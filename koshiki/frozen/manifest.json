@@ -1,7 +1,7 @@
 {
   "source": "C:\\Users\\Reiwa\\Documents\\Codex\\2026-12-11\\ok-l\\work\\16x9-patch\\koshiki\\raw\\master_10037.jpg",
-  "source_sha256": "269a357abc33f720fa4bf022d32affacd0cfd2821fb97729208694c8ee0a7b6b",
-  "master_sha256": "89badb5a96124ff1551622518b4c4fd8a2680ee1ec14ce27e6cd2a9b6d63096d",
+  "source_sha256": "b3885e18ad192bce18c3af0364e90fa08f787cc961e19d6f6b548a1bdbd47808",
+  "master_sha256": "142a1849faf5717539ad93fc669c45b90f26864ce59e11bda53edf85469990ec",
   "matte_params": {
     "border_tol": 32.0,
     "bg_dist": 36.0,
@@ -26,49 +26,254 @@
     "gamma": 0.96,
     "sat_scale": 1.0
   },
+  "hair_grade_params": {
+    "dl": 5.75,
+    "da": 2.1,
+    "db": -2.15
+  },
+  "colorimetry_before": {
+    "label": "master_before_hair_grade",
+    "hair_px": 77155,
+    "shadow": {
+      "rgb": [
+        34.0,
+        30.0,
+        48.0
+      ],
+      "hsv": [
+        253.3,
+        37.5,
+        18.8
+      ],
+      "lab": [
+        12.49,
+        6.84,
+        -11.24
+      ],
+      "C": 13.16,
+      "h_ab": 301.32
+    },
+    "midtone": {
+      "rgb": [
+        58.0,
+        53.0,
+        74.0
+      ],
+      "hsv": [
+        254.3,
+        28.4,
+        29.0
+      ],
+      "lab": [
+        23.47,
+        7.38,
+        -12.12
+      ],
+      "C": 14.19,
+      "h_ab": 301.35
+    },
+    "highlight": {
+      "rgb": [
+        104.0,
+        96.0,
+        119.0
+      ],
+      "hsv": [
+        260.9,
+        19.3,
+        46.7
+      ],
+      "lab": [
+        42.22,
+        8.13,
+        -11.76
+      ],
+      "C": 14.3,
+      "h_ab": 304.65
+    },
+    "crown": {
+      "rgb": [
+        85.0,
+        80.0,
+        103.0
+      ],
+      "hsv": [
+        253.0,
+        22.3,
+        40.4
+      ],
+      "lab": [
+        35.3,
+        7.32,
+        -12.55
+      ],
+      "C": 14.53,
+      "h_ab": 300.23
+    },
+    "blazer": {
+      "rgb": [
+        56.0,
+        56.0,
+        56.0
+      ],
+      "hsv": [
+        0.0,
+        0.0,
+        22.0
+      ],
+      "lab": [
+        23.52,
+        -0.0,
+        0.0
+      ],
+      "C": 0.0,
+      "h_ab": 158.2
+    },
+    "hair_to_blazer_dE76": 14.19
+  },
+  "colorimetry_after": {
+    "label": "master_after_hair_grade",
+    "hair_px": 77155,
+    "shadow": {
+      "rgb": [
+        37.0,
+        33.0,
+        53.0
+      ],
+      "hsv": [
+        252.0,
+        37.7,
+        20.8
+      ],
+      "lab": [
+        14.05,
+        7.35,
+        -12.39
+      ],
+      "C": 14.4,
+      "h_ab": 300.67
+    },
+    "midtone": {
+      "rgb": [
+        69.0,
+        61.0,
+        86.0
+      ],
+      "hsv": [
+        259.2,
+        29.1,
+        33.7
+      ],
+      "lab": [
+        27.5,
+        9.36,
+        -13.75
+      ],
+      "C": 16.63,
+      "h_ab": 304.26
+    },
+    "highlight": {
+      "rgb": [
+        120.0,
+        109.0,
+        137.0
+      ],
+      "hsv": [
+        263.6,
+        20.4,
+        53.7
+      ],
+      "lab": [
+        47.93,
+        10.14,
+        -13.8
+      ],
+      "C": 17.12,
+      "h_ab": 306.31
+    },
+    "crown": {
+      "rgb": [
+        101.0,
+        93.0,
+        121.0
+      ],
+      "hsv": [
+        257.1,
+        23.1,
+        47.5
+      ],
+      "lab": [
+        41.18,
+        9.37,
+        -14.59
+      ],
+      "C": 17.34,
+      "h_ab": 302.73
+    },
+    "blazer": {
+      "rgb": [
+        56.0,
+        56.0,
+        56.0
+      ],
+      "hsv": [
+        0.0,
+        0.0,
+        22.0
+      ],
+      "lab": [
+        23.52,
+        -0.0,
+        0.0
+      ],
+      "C": 0.0,
+      "h_ab": 158.2
+    },
+    "hair_to_blazer_dE76": 17.1
+  },
   "bbox_8px": [
     368,
     72,
-    928,
+    936,
     820
   ],
   "stats_before": {
     "label": "master_before_lut",
     "bbox128": [
-      381,
+      380,
       86,
       918,
       820
     ],
-    "luma_mean": 85.57,
-    "luma_std": 54.88,
-    "sat_mean": 0.171,
-    "grad_mean": 10.83,
-    "blazer_peak": 74,
-    "white_v": 0.954,
-    "white_s": 0.034,
-    "semi_frac": 0.0819,
-    "semi_med_a": 128,
+    "luma_mean": 80.11,
+    "luma_std": 57.05,
+    "sat_mean": 0.214,
+    "grad_mean": 11.88,
+    "blazer_peak": 72,
+    "white_v": 0.96,
+    "white_s": 0.037,
+    "semi_frac": 0.0788,
+    "semi_med_a": 123,
     "green_dom_px": 0,
-    "n_comp": 101
+    "n_comp": 108
   },
   "stats_after": {
     "label": "master_after_lut",
     "bbox128": [
-      381,
+      380,
       86,
       918,
       820
     ],
-    "luma_mean": 88.84,
-    "luma_std": 54.44,
-    "sat_mean": 0.166,
-    "grad_mean": 10.94,
-    "blazer_peak": 78,
-    "white_v": 0.953,
-    "white_s": 0.034,
-    "semi_frac": 0.0804,
-    "semi_med_a": 134,
+    "luma_mean": 86.35,
+    "luma_std": 56.45,
+    "sat_mean": 0.21,
+    "grad_mean": 12.65,
+    "blazer_peak": 76,
+    "white_v": 0.959,
+    "white_s": 0.037,
+    "semi_frac": 0.0774,
+    "semi_med_a": 128,
     "green_dom_px": 0,
     "n_comp": 1
   }
