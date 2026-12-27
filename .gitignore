@@ -1,0 +1,35 @@
+# Game binaries, archives, and Python cache
+*.exe
+*.PAK
+*.cz
+__pycache__/
+*.pyc
+
+# Personal Steam save backups and original game slot backups
+save-backup-pre-16x9/
+koshiki/backups/
+
+# Extracted game assets and regeneratable 16:9 build intermediates
+inspect/
+verify-rt/
+othcg-16x9/
+script-16x9/
+suginami-charcg-16x9/
+suginami-png-16x9/
+suginami-png-4x3/
+
+# Extracted Koshiki refs, mockups (contain official BGs/sprites/UI), and build outputs
+koshiki/refs/
+koshiki/tmp_extract/
+koshiki/verify-rt/
+koshiki/cz-roundtrip/
+koshiki/charcg-koshiki/
+koshiki/script-koshiki/
+koshiki/mockups/
+
+# Intermediate Koshiki processing previews
+koshiki/frozen/*_matted_raw.png
+koshiki/frozen/*_on_green.png
+koshiki/frozen/expr_diff_map.png
+koshiki/frozen/face_grid.png
+koshiki/frozen/roi_mask_preview.png
