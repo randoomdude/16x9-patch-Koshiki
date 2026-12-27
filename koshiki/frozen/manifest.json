@@ -1,0 +1,75 @@
+{
+  "source": "C:\\Users\\Reiwa\\Documents\\Codex\\2026-12-11\\ok-l\\work\\16x9-patch\\koshiki\\raw\\master_10037.jpg",
+  "source_sha256": "269a357abc33f720fa4bf022d32affacd0cfd2821fb97729208694c8ee0a7b6b",
+  "master_sha256": "89badb5a96124ff1551622518b4c4fd8a2680ee1ec14ce27e6cd2a9b6d63096d",
+  "matte_params": {
+    "border_tol": 32.0,
+    "bg_dist": 36.0,
+    "bg_dom": 80.0,
+    "u_radius": 3.5,
+    "edge_ink": true
+  },
+  "scale": 0.7,
+  "scaled_size": [
+    605,
+    806
+  ],
+  "place_xy": [
+    340,
+    45
+  ],
+  "head_top": 86,
+  "center_x": 640,
+  "lut_params": {
+    "gain": 1.0,
+    "bias": 0.0,
+    "gamma": 0.96,
+    "sat_scale": 1.0
+  },
+  "bbox_8px": [
+    368,
+    72,
+    928,
+    820
+  ],
+  "stats_before": {
+    "label": "master_before_lut",
+    "bbox128": [
+      381,
+      86,
+      918,
+      820
+    ],
+    "luma_mean": 85.57,
+    "luma_std": 54.88,
+    "sat_mean": 0.171,
+    "grad_mean": 10.83,
+    "blazer_peak": 74,
+    "white_v": 0.954,
+    "white_s": 0.034,
+    "semi_frac": 0.0819,
+    "semi_med_a": 128,
+    "green_dom_px": 0,
+    "n_comp": 101
+  },
+  "stats_after": {
+    "label": "master_after_lut",
+    "bbox128": [
+      381,
+      86,
+      918,
+      820
+    ],
+    "luma_mean": 88.84,
+    "luma_std": 54.44,
+    "sat_mean": 0.166,
+    "grad_mean": 10.94,
+    "blazer_peak": 78,
+    "white_v": 0.953,
+    "white_s": 0.034,
+    "semi_frac": 0.0804,
+    "semi_med_a": 134,
+    "green_dom_px": 0,
+    "n_comp": 1
+  }
+}
